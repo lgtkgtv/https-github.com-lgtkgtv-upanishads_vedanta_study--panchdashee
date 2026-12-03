@@ -12,6 +12,7 @@ window.VEDANTA_DATA.meta = {
   pdfInventory: [
     {
       filename: "pd_ch1.pdf",
+      sourceUrl: "https://workdrive.zohoexternal.in/file/kxdi2009d550641af451c9cb29a5a08de9bc1",
       code: "Text 47.01",
       book: "Book 1: Tattwa Viveka",
       title: "The Differentiation of the Reality",
@@ -23,6 +24,7 @@ window.VEDANTA_DATA.meta = {
     },
     {
       filename: "pd_ch2.pdf",
+      sourceUrl: "https://workdrive.zohoexternal.in/file/kxdi2fc4e7428966449e9833d81fd34ced582",
       code: "Text 47.02",
       book: "Book 2: Pancha Maha Bhoota Viveka",
       title: "The Differentiation of the Five Elements",
@@ -34,6 +36,7 @@ window.VEDANTA_DATA.meta = {
     },
     {
       filename: "pd_ch3.pdf",
+      sourceUrl: "https://workdrive.zohoexternal.in/file/kxdi29f0865cef0c24c12a6339821f2728a37",
       code: "Text 47.03",
       book: "Book 3: Pancha Kosha Viveka",
       title: "The Differentiation of the Five Sheaths",
@@ -45,6 +48,7 @@ window.VEDANTA_DATA.meta = {
     },
     {
       filename: "pd_ch3_qa.pdf",
+      sourceUrl: "https://workdrive.zohoexternal.in/file/kxdi27c8ec7a0328c46fd812b9df9158d7c1a",
       code: "Text 47.03 (Duplicate)",
       book: "Book 3: Pancha Kosha Viveka",
       title: "Exact Byte-Identical Copy of pd_ch3.pdf",
@@ -56,6 +60,7 @@ window.VEDANTA_DATA.meta = {
     },
     {
       filename: "pd_ch4.pdf",
+      sourceUrl: "https://workdrive.zohoexternal.in/file/kxdi22693445c70a44af3a9ef66288b7e41e7",
       code: "Text 47.04",
       book: "Book 4: Dvaita Viveka",
       title: "The Differentiation of Duality",
@@ -67,6 +72,7 @@ window.VEDANTA_DATA.meta = {
     },
     {
       filename: "pd_ch5.pdf",
+      sourceUrl: "https://workdrive.zohoexternal.in/file/kxdi2169f26553e774f0daa309e3d6a3b34c0",
       code: "Text 47.05",
       book: "Book 5: Mahavakya Viveka (Advanced Webinar)",
       title: "Fixing the Meaning of the Great Sayings",
@@ -78,6 +84,7 @@ window.VEDANTA_DATA.meta = {
     },
     {
       filename: "33_Mahavakya_Viveka_-_Panchadashi.pdf",
+      sourceUrl: "https://workdrive.zohoexternal.in/file/kxdi2189c3fc7ae534648800f9447a61dd1c3",
       code: "Text 33",
       book: "Book 5: Mahavakya Viveka (Sandeepany Elementary)",
       title: "The Four Great Vedic Statements",
@@ -89,6 +96,7 @@ window.VEDANTA_DATA.meta = {
     },
     {
       filename: "pd_ch6.1.pdf",
+      sourceUrl: "https://workdrive.zohoexternal.in/file/kxdi287a88106bf1945bcbd27165cb762d2de",
       code: "Text 47.06.1",
       book: "Book 6: Chitra Deepa (Part 1 of 3)",
       title: "The Lamp of the Picture (vv. 1–101)",
@@ -100,6 +108,7 @@ window.VEDANTA_DATA.meta = {
     },
     {
       filename: "pd_ch6.2.pdf",
+      sourceUrl: "https://workdrive.zohoexternal.in/file/kxdi28ba155d0f6824349885157521f0e77d4",
       code: "Text 47.06.2",
       book: "Book 6: Chitra Deepa (Part 2 of 3)",
       title: "The Lamp of the Picture (vv. 102–185)",
@@ -111,9 +120,9 @@ window.VEDANTA_DATA.meta = {
     }
   ],
   panchadashiArchitecture: [
-    { part: "Part 1: SAT (Viveka Prakaranas)", chapters: "Books 1–5 (Covered completely in your PDFs)", verses: 294, focus: "Discrimination between the Real (Existence) and the unreal (appearances)" },
+    { part: "Part 1: SAT (Viveka Prakaranas)", chapters: "Books 1–5 (Covered completely in source texts)", verses: 294, focus: "Discrimination between the Real (Existence) and the unreal (appearances)" },
     { part: "Part 2: CHIT (Deepa Prakaranas)", chapters: "Books 6–10 (Book 6 vv. 1–174 covered in pd_ch6.1 & pd_ch6.2)", verses: 848, focus: "Awareness/Light aspect of Reality (Chitra, Tripti, Kootastha, Dhyana, Nataka)" },
-    { part: "Part 3: ANANDA (Ananda Prakaranas)", chapters: "Books 11–15 (Reference only; not in pdf/)", verses: 429, focus: "Bliss aspect of Reality (Yoga, Atma, Advaita, Vidya, Vishaya)" }
+    { part: "Part 3: ANANDA (Ananda Prakaranas)", chapters: "Books 11–15 (Reference only; not in source links)", verses: 429, focus: "Bliss aspect of Reality (Yoga, Atma, Advaita, Vidya, Vishaya)" }
   ],
   lenses: [
     {

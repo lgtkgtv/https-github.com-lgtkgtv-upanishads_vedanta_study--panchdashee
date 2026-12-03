@@ -135,7 +135,7 @@
         <div class="hero-eyebrow">Personalized Study Path • ${escapeHtml(lens.label)} • ${state.pace === "quick" ? "Quick Overview Mode" : "Deep Scholarly Mode"}</div>
         <h2>Master Swami Vidyaranya's <em>Panchadashi</em> — Fast, Interactive &amp; Critically Grounded</h2>
         <p class="muted">
-          Synthesizes all 9 PDFs in your <code>pdf/</code> folder (Books 1–6.2 + the 2013 <em>Mahavakya Viveka</em> companion).
+          Synthesizes all 9 original Vedantic study texts (Books 1–6.2 + the 2013 <em>Mahavakya Viveka</em> companion) with direct links to their original Zoho WorkDrive source PDFs.
           Explore timeless philosophy of consciousness and psychology alongside modern science, social ethics, and candid critical analysis.
         </p>
         <div class="hero-actions">
@@ -216,8 +216,8 @@
 
       <div class="section-header">
         <div>
-          <h3>Complete Audit of Your <code>pdf/</code> Folder (9 Files)</h3>
-          <p class="tiny-muted">Verified file inventory, authorship notes, duplicate check, and unfinished section notices.</p>
+          <h3>Original Source Documents &amp; Audit (9 PDFs)</h3>
+          <p class="tiny-muted">PDFs are not hosted here; click any filename to open the original source document on Zoho WorkDrive.</p>
         </div>
       </div>
 
@@ -225,7 +225,7 @@
         <table>
           <thead>
             <tr>
-              <th>File</th>
+              <th>Original Source PDF</th>
               <th>Text &amp; Scope</th>
               <th>Status</th>
               <th>Key Observations</th>
@@ -234,7 +234,12 @@
           <tbody>
             ${DATA.meta.pdfInventory.map(f => `
               <tr>
-                <td><code>${escapeHtml(f.filename)}</code><div class="tiny-muted">${escapeHtml(f.code)} • ${escapeHtml(f.pages)}</div></td>
+                <td>
+                  <a href="${escapeHtml(f.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:600; text-decoration:none;">
+                    <code>${escapeHtml(f.filename)}</code> ↗
+                  </a>
+                  <div class="tiny-muted">${escapeHtml(f.code)} • ${escapeHtml(f.pages)}</div>
+                </td>
                 <td><strong>${escapeHtml(f.book)}</strong><div class="tiny-muted">${escapeHtml(f.verses)}</div></td>
                 <td><span class="badge ${f.status.includes("Duplicate") || f.status.includes("Incomplete") ? "rose" : "teal"}">${escapeHtml(f.status)}</span></td>
                 <td>${escapeHtml(f.notes)}</td>
@@ -251,8 +256,14 @@
   }
 
   // ==================== VIEW 2: CHAPTER TUTORIALS ====================
+  function getPdfLinkObj(filename) {
+    return (DATA.meta.pdfInventory || []).find(f => f.filename === filename);
+  }
+
   function renderChapters() {
     const ch = DATA.chapters.find(c => c.id === state.activeChapterId) || DATA.chapters[0];
+    const pdfMeta = getPdfLinkObj(ch.pdfFile);
+    const companionMeta = ch.id === "ch5" ? getPdfLinkObj("33_Mahavakya_Viveka_-_Panchadashi.pdf") : null;
     const isDone = state.completedChapters.includes(ch.id);
     const lens = getLensObj();
     const noteText = state.notes[ch.id] || "";
@@ -279,7 +290,8 @@
             <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.45rem;">
               <span class="badge primary">${escapeHtml(ch.number)}</span>
               <span class="badge">${escapeHtml(ch.verses)}</span>
-              <span class="badge">Source: <code>${escapeHtml(ch.pdfFile)}</code></span>
+              ${pdfMeta ? `<a class="badge" style="text-decoration:none; color:var(--primary);" href="${escapeHtml(pdfMeta.sourceUrl)}" target="_blank" rel="noopener noreferrer">Source: <code>${escapeHtml(ch.pdfFile)}</code> ↗</a>` : `<span class="badge">Source: <code>${escapeHtml(ch.pdfFile)}</code></span>`}
+              ${companionMeta ? `<a class="badge" style="text-decoration:none; color:var(--primary);" href="${escapeHtml(companionMeta.sourceUrl)}" target="_blank" rel="noopener noreferrer">Text 33 Companion ↗</a>` : ""}
               <span class="badge teal">${state.pace === "quick" ? ch.readTimeQuick + " quick read" : ch.readTimeDeep + " deep read"}</span>
             </div>
             <h2 style="margin-bottom:0.2rem;">${escapeHtml(ch.title)} — <span class="muted" style="font-weight:400;">${escapeHtml(ch.subtitle)}</span></h2>

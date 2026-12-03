@@ -1,20 +1,24 @@
 # Panchadashi Interactive Study Studio
 
-An interactive, personalized, zero-dependency static study website built from the complete set of *Panchadashee* (Panchadashi) PDFs in [`pdf/`](pdf/). Designed to make deep Advaita Vedanta philosophy fast to grasp, directly applicable to modern science, psychology, and ethics, and examined with candid critical scholarship.
+**Live Website:** https://lgtkgtv.github.io/upanishads_vedanta_study--panchdashee/
 
-## Covered Source Corpus (`pdf/`)
+An interactive, personalized, zero-dependency static study website built from Swami Vidyaranya's *Panchadashee* (Panchadashi) study series (Chinmaya International Foundation / Swami Gurubhaktananda reflections on lectures by Swami Advayanandaji). Designed to make deep Advaita Vedanta philosophy fast to grasp, directly applicable to modern science, psychology, and ethics, and examined with candid critical scholarship.
 
-| File | Book / Title | Verses | Notes |
+## Source Corpus (Original Download URLs)
+
+The source PDFs are not hosted in this repository; each study module links directly to its original Zoho WorkDrive source document:
+
+| Book / Title | Verses | Original Source PDF | Notes |
 | --- | --- | --- | --- |
-| `pd_ch1.pdf` | Book 1: *Tattwa Viveka* | 65 vv. | Three states, *Anvaya-Vyatireka*, *Sat-Chit-Ananda*, 4 Logical Fallacies (v. 50), *Sadhana*, *Dharma* |
-| `pd_ch2.pdf` | Book 2: *Pancha Maha Bhoota Viveka* | 109 vv. | 5 elements, 10 organs, 3 *Bhedas*, debates with *Shunyavadins* & *Naiyayikas*, *Maya*, 1/10th hierarchy |
-| `pd_ch3.pdf` | Book 3: *Pancha Kosha Viveka* | 43 vv. | Peeling the 5 Sheaths, "peeled onion" reply, *Satyam-Jnaanam-Anantam*, *Aparoksha* ("7th Pramana") |
-| `pd_ch3_qa.pdf` | Duplicate of `pd_ch3.pdf` | 43 vv. | Exact SHA-256 duplicate of `pd_ch3.pdf` (no separate Q&A supplement) |
-| `pd_ch4.pdf` | Book 4: *Dvaita Viveka* | 69 vv. | *Ishwara-Srishti* vs. *Jiva-Srishti*, *Saptaanna*, Clay vs. Thought Pot, *Teevra/Manda*, *Baadhit Ahamkara* |
-| `pd_ch5.pdf` | Book 5: *Mahavakya Viveka* (Advanced) | 8 vv. | Deep webinar analysis of all 4 Mahavakyas, 5 Routes to Identity, *Aitareya* Ch. 3, *Mandukya* Om |
-| `33_Mahavakya_Viveka_-_Panchadashi.pdf` | Text 33: *Mahavakya Viveka* (Elementary) | 8 vv. | 2013 Sandeepany introductory companion to `pd_ch5.pdf` |
-| `pd_ch6.1.pdf` | Book 6: *Chitra Deepa* (Part 1/3) | vv. 1–101 | 6-stage Painted Canvas, 4-fold Consciousness, *Avarana/Vikshepa*, 7 views of Self, Size, Sentience |
-| `pd_ch6.2.pdf` | Book 6: *Chitra Deepa* (Part 2/3) | vv. 102–174 (+ stubs 175–185) | 6 views of *Ishwara*, *Maya* as wonder, *DNA/Software Vasanas*, *Antaryami* (incomplete after v. 174) |
+| Book 1: *Tattwa Viveka* | 65 vv. | [`pd_ch1.pdf`](https://workdrive.zohoexternal.in/file/kxdi2009d550641af451c9cb29a5a08de9bc1) | Three states, *Anvaya-Vyatireka*, *Sat-Chit-Ananda*, 4 Logical Fallacies (v. 50), *Sadhana*, *Dharma* |
+| Book 2: *Pancha Maha Bhoota Viveka* | 109 vv. | [`pd_ch2.pdf`](https://workdrive.zohoexternal.in/file/kxdi2fc4e7428966449e9833d81fd34ced582) | 5 elements, 10 organs, 3 *Bhedas*, debates with *Shunyavadins* & *Naiyayikas*, *Maya*, 1/10th hierarchy |
+| Book 3: *Pancha Kosha Viveka* | 43 vv. | [`pd_ch3.pdf`](https://workdrive.zohoexternal.in/file/kxdi29f0865cef0c24c12a6339821f2728a37) | Peeling the 5 Sheaths, "peeled onion" reply, *Satyam-Jnaanam-Anantam*, *Aparoksha* ("7th Pramana") |
+| Book 3 Duplicate (`pd_ch3_qa.pdf`) | 43 vv. | [`pd_ch3_qa.pdf`](https://workdrive.zohoexternal.in/file/kxdi27c8ec7a0328c46fd812b9df9158d7c1a) | Exact SHA-256 duplicate of `pd_ch3.pdf` (no separate Q&A supplement) |
+| Book 4: *Dvaita Viveka* | 69 vv. | [`pd_ch4.pdf`](https://workdrive.zohoexternal.in/file/kxdi22693445c70a44af3a9ef66288b7e41e7) | *Ishwara-Srishti* vs. *Jiva-Srishti*, *Saptaanna*, Clay vs. Thought Pot, *Teevra/Manda*, *Baadhit Ahamkara* |
+| Book 5: *Mahavakya Viveka* (Advanced) | 8 vv. | [`pd_ch5.pdf`](https://workdrive.zohoexternal.in/file/kxdi2169f26553e774f0daa309e3d6a3b34c0) | Deep webinar analysis of all 4 Mahavakyas, 5 Routes to Identity, *Aitareya* Ch. 3, *Mandukya* Om |
+| Text 33: *Mahavakya Viveka* (Elementary) | 8 vv. | [`33_Mahavakya_Viveka_-_Panchadashi.pdf`](https://workdrive.zohoexternal.in/file/kxdi2189c3fc7ae534648800f9447a61dd1c3) | 2013 Sandeepany introductory companion to `pd_ch5.pdf` |
+| Book 6: *Chitra Deepa* (Part 1/3) | vv. 1–101 | [`pd_ch6.1.pdf`](https://workdrive.zohoexternal.in/file/kxdi287a88106bf1945bcbd27165cb762d2de) | 6-stage Painted Canvas, 4-fold Consciousness, *Avarana/Vikshepa*, 7 views of Self, Size, Sentience |
+| Book 6: *Chitra Deepa* (Part 2/3) | vv. 102–174 (+ stubs 175–185) | [`pd_ch6.2.pdf`](https://workdrive.zohoexternal.in/file/kxdi28ba155d0f6824349885157521f0e77d4) | 6 views of *Ishwara*, *Maya* as wonder, *DNA/Software Vasanas*, *Antaryami* (incomplete after v. 174) |
 
 ## Features
 
@@ -29,20 +33,11 @@ An interactive, personalized, zero-dependency static study website built from th
 - **Modern Relevance Matrix & Critical Inquiry Explorer**: Connects philosophy to predictive processing, flow states, habit loops, and ecology—while candidly examining caste essentialism, gender tropes, polemics, scriptural dogmatism, scientific mischaracterizations, and metaphysical leaps.
 - **Sanskrit Flashcards, Glossary & Adaptive Quizzes**.
 
-## Publishing as a Static Website on GitHub Pages
+## Publishing on GitHub Pages
 
 Zero build tools are required (`index.html`, `styles.css`, `app.js`, and `data/*.js` run directly in any browser and on GitHub Pages):
 
-1. Initialize and push this folder to a GitHub repository:
-   ```bash
-   git init
-   git add .
-   git commit -m "Add Panchadashi Interactive Study Studio"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<your-repo>.git
-   git push -u origin main
-   ```
-   *(Tip: If you don't want to upload the large raw PDFs in `pdf/` to GitHub, add `pdf/` to `.gitignore` before committing—the website doesn't require the raw PDFs at runtime.)*
+1. Ensure the GitHub repository is named `upanishads_vedanta_study--panchdashee` (under account `lgtkgtv`) so Pages resolves to `https://lgtkgtv.github.io/upanishads_vedanta_study--panchdashee/`.
 2. On GitHub, go to **Settings → Pages**.
 3. Under **Build and deployment**, select **Deploy from a branch**, choose **`main`** and **`/ (root)`**, and click **Save**.
-4. Your interactive study site will be live at `https://<your-username>.github.io/<your-repo>/`.
+4. Your interactive study site will be live at https://lgtkgtv.github.io/upanishads_vedanta_study--panchdashee/.
