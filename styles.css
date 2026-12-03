@@ -19,7 +19,8 @@
   --radius: 14px;
   --radius-sm: 9px;
   --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Inter', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-dev: 'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', sans-serif;
   --font-mono: 'JetBrains Mono', Consolas, monospace;
 }
 
@@ -579,10 +580,26 @@ tr:last-child td {
 }
 
 .sanskrit-dev {
-  font-size: 1rem;
+  font-family: var(--font-dev);
+  font-size: 1.04rem;
   font-weight: 600;
   color: var(--primary);
   margin: 0.35rem 0;
+}
+
+.dev-script {
+  font-family: var(--font-dev);
+  font-weight: 500;
+  font-size: 0.94em;
+  color: var(--primary);
+  opacity: 0.92;
+}
+
+.chapter-pill.active .dev-script,
+.state-toggle.active .dev-script,
+.primary-btn .dev-script {
+  color: inherit;
+  opacity: 0.95;
 }
 
 .translit {

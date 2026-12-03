@@ -73,6 +73,358 @@
       .replace(/'/g, "&#39;");
   }
 
+  const SANSKRIT_TERMS = [
+    ["Abhinna Nimitta Upadana Karana", "अभिन्न-निमित्त-उपादान कारण"],
+    ["Abhinna Upadana-Nimitta Karana", "अभिन्न-निमित्त-उपादान कारण"],
+    ["Abhinna Nimitta-Upadana", "अभिन्न-निमित्त-उपादान"],
+    ["Pancha Maha Bhoota Viveka", "पञ्चमहाभूतविवेक"],
+    ["Bhaaga-Tyaaga Lakshana", "भाग-त्याग लक्षणा"],
+    ["Bhaaga Tyaaga Lakshana", "भाग-त्याग लक्षणा"],
+    ["Jahad-Ajahal Lakshana", "जहदजहल्लक्षणा"],
+    ["Satyam-Jnanam-Anantam", "सत्यं ज्ञानम् अनन्तम्"],
+    ["Satyam-Jnaanam-Anantam", "सत्यं ज्ञानम् अनन्तम्"],
+    ["Satyam Jnaanam Anantam", "सत्यं ज्ञानम् अनन्तम्"],
+    ["Anubandha Chatushtaya", "अनुबन्धचतुष्टय"],
+    ["Sadhana Chatushtaya", "साधनचतुष्टय"],
+    ["Pancha Kosha Viveka", "पञ्चकोशविवेक"],
+    ["Prarabdha Sahita Vikshepa", "प्रारब्ध सहित विक्षेप"],
+    ["Shruti Anusarini Yukti", "श्रुत्यनुसारिणी युक्ति"],
+    ["Shastra Aanarthakya Dosha", "शास्त्रानर्थक्य दोष"],
+    ["Swa-Visesha Guna", "स्वविशेष गुण"],
+    ["Swa-Karana Guna", "स्वकारण गुण"],
+    ["Swa-Visesha Gunas", "स्वविशेष गुण"],
+    ["Swa-Karana Gunas", "स्वकारण गुण"],
+    ["Guna-Dosha Vichaara", "गुण-दोष विचार"],
+    ["Tattwa Bubhutsu Katha", "तत्त्वबुभुत्सु कथा"],
+    ["Nirvikalpa Samadhi", "निर्विकल्प समाधि"],
+    ["Savikalpa Samadhi", "सविकल्प समाधि"],
+    ["Sahaja Samadhi", "सहज समाधि"],
+    ["Sat-Chit-Ananda", "सच्चिदानन्द"],
+    ["Satchidananda", "सच्चिदानन्द"],
+    ["Anvaya-Vyatireka", "अन्वय-व्यतिरेक"],
+    ["Viparita Bhavana", "विपरीत भावना"],
+    ["Viparita Bhaavana", "विपरीत भावना"],
+    ["Brahmakara Vritti", "ब्रह्माकार वृत्ति"],
+    ["Brahmaakaara Vritti", "ब्रह्माकार वृत्ति"],
+    ["Prajnanam Brahma", "प्रज्ञानं ब्रह्म"],
+    ["Aham Brahmasmi", "अहं ब्रह्मास्मि"],
+    ["Aham Brahmaasmi", "अहं ब्रह्मास्मि"],
+    ["Ayam Atma Brahman", "अयमात्मा ब्रह्म"],
+    ["Ayam Aatmaa Brahma", "अयमात्मा ब्रह्म"],
+    ["Mahavakya Viveka", "महावाक्यविवेक"],
+    ["Mahavakya Vivekah", "महावाक्यविवेकः"],
+    ["Mithyaatva Nishchaya", "मिथ्यात्व निश्चय"],
+    ["Baadhit Ahamkara", "बाधित अहङ्कार"],
+    ["Baadita Ahamkara", "बाधित अहङ्कार"],
+    ["Akrita-Abhyaagama", "अकृत-अभ्यागम"],
+    ["Akrita Abhyaagama", "अकृत-अभ्यागम"],
+    ["Krita-Vinaasha", "कृत-विनाश"],
+    ["Anandamaya Kosha", "आनन्दमय कोश"],
+    ["Vijnanamaya Kosha", "विज्ञानमय कोश"],
+    ["Manomaya Kosha", "मनोमय कोश"],
+    ["Pranamaya Kosha", "प्राणमय कोश"],
+    ["Annamaya Kosha", "अन्नमय कोश"],
+    ["Pancha Kosha", "पञ्चकोश"],
+    ["Pancha Koshas", "पञ्चकोश"],
+    ["Jnatritva Bhava", "ज्ञातृत्व भाव"],
+    ["Chitta Ekagrata", "चित्तैकाग्रता"],
+    ["Chitta Shuddhi", "चित्तशुद्धि"],
+    ["Pratipaksha Bhavana", "प्रतिपक्ष भावना"],
+    ["Upadana Karana", "उपादान कारण"],
+    ["Upaadaana Kaarana", "उपादान कारण"],
+    ["Nimitta Karana", "निमित्त कारण"],
+    ["Nimitta Kaarana", "निमित्त कारण"],
+    ["Linga Shareera", "लिङ्गशरीर"],
+    ["Linga Sharira", "लिङ्गशरीर"],
+    ["Dharma Megham", "धर्ममेघ"],
+    ["Ishwara-Srishti", "ईश्वरसृष्टि"],
+    ["Jiva-Srishti", "जीवसृष्टि"],
+    ["Swaroopa", "स्वरूप"],
+    ["Anirvachaneeya", "अनिर्वचनीय"],
+    ["Tattwa Viveka", "तत्त्वविवेक"],
+    ["Dvaita Viveka", "द्वैतविवेक"],
+    ["Dvaita Vivekah", "द्वैतविवेकः"],
+    ["Chitra Deepa", "चित्रदीप"],
+    ["Advaita Vedanta", "अद्वैत वेदान्त"],
+    ["Visishtadvaita", "विशिष्टाद्वैत"],
+    ["Panchadashee", "पञ्चदशी"],
+    ["Panchadashi", "पञ्चदशी"],
+    ["Tat Twam Asi", "तत्त्वमसि"],
+    ["Lakshana Vakya", "लक्षणवाक्य"],
+    ["Anubhava Vakya", "अनुभववाक्य"],
+    ["Upadesha Vakya", "उपदेशवाक्य"],
+    ["Anusandhana Vakya", "अनुसन्धानवाक्य"],
+    ["Pancheekarana", "पञ्चीकरण"],
+    ["Vyavahaarika", "व्यावहारिक"],
+    ["Vyavaharic", "व्यावहारिक"],
+    ["Praatibhaasika", "प्रातिभासिक"],
+    ["Pratibhashika", "प्रातिभासिक"],
+    ["Paaramaarthika", "पारमार्थिक"],
+    ["Paramarthic", "पारमार्थिक"],
+    ["Hiranyagarbha", "हिरण्यगर्भ"],
+    ["Megha-akasha", "मेघाकाश"],
+    ["Ghata-akasha", "घटाकाश"],
+    ["Jala-akasha", "जलाकाश"],
+    ["Maha-akasha", "महाकाश"],
+    ["Tusharakasha", "तुषाराकाश"],
+    ["Pratibandha", "प्रतिबन्ध"],
+    ["Antahkarana", "अन्तःकरण"],
+    ["Nididhyasana", "निदिध्यासन"],
+    ["Swaprakasha", "स्वप्रकाश"],
+    ["Svaprakaasha", "स्वप्रकाश"],
+    ["Swayam Prabha", "स्वयंप्रभा"],
+    ["Sthithaprajna", "स्थितप्रज्ञ"],
+    ["Sthitaprajna", "स्थितप्रज्ञ"],
+    ["Krita Naasha", "कृत-नाश"],
+    ["Shad-Ripus", "षड्रिपु"],
+    ["Manoraajya", "मनोराज्य"],
+    ["Dosha-Drishti", "दोषदृष्टि"],
+    ["Dosha Drishti", "दोषदृष्टि"],
+    ["Indriyaatmavadins", "इन्द्रियात्मवादी"],
+    ["Vijnanavadins", "विज्ञानवादी"],
+    ["Vijnanavada", "विज्ञानवाद"],
+    ["Shunyavadins", "शून्यवादी"],
+    ["Shunyavada", "शून्यवाद"],
+    ["Shoonyavada", "शून्यवाद"],
+    ["Maadhyamikas", "माध्यमिक"],
+    ["Maadhyamika", "माध्यमिक"],
+    ["Yogachara", "योगाचार"],
+    ["Aatmaa-Aashraya", "आत्माश्रय"],
+    ["Anyonya-Aashraya", "अन्योन्याश्रय"],
+    ["Anavasthaa", "अनवस्था"],
+    ["Chakraka", "चक्रक"],
+    ["Taadaatmya", "तादात्म्य"],
+    ["Chidaabhaasa", "चिदाभास"],
+    ["Chidabhasa", "चिदाभास"],
+    ["Vaachyaartha", "वाच्यार्थ"],
+    ["Lakshyaartha", "लक्ष्यार्थ"],
+    ["Jnanendriyas", "ज्ञानेन्द्रिय"],
+    ["Karmendriyas", "कर्मेन्द्रिय"],
+    ["Jivanmukti", "जीवन्मुक्ति"],
+    ["Jeevanmukti", "जीवन्मुक्ति"],
+    ["Jivanmukta", "जीवन्मुक्त"],
+    ["Jeevanmukta", "जीवन्मुक्त"],
+    ["Drishtaantas", "दृष्टान्त"],
+    ["Drishtaanta", "दृष्टान्त"],
+    ["Vaishvanara", "वैश्वानर"],
+    ["Vaishwanara", "वैश्वानर"],
+    ["Sootraatmaa", "सूत्रात्मा"],
+    ["Sushupti", "सुषुप्ति"],
+    ["Vijnanamaya", "विज्ञानमय"],
+    ["Anandamaya", "आनन्दमय"],
+    ["Annamaya", "अन्नमय"],
+    ["Pranamaya", "प्राणमय"],
+    ["Manomaya", "मनोमय"],
+    ["Mahavakyas", "महावाक्य"],
+    ["Mahavakya", "महावाक्य"],
+    ["Visheshana", "विशेषण"],
+    ["Visheshya", "विशेष्य"],
+    ["Paramatman", "परमात्मन्"],
+    ["Ahamkara", "अहङ्कार"],
+    ["Kootastha", "कूटस्थ"],
+    ["Pratyaksha", "प्रत्यक्ष"],
+    ["Aparoksha", "अपरोक्ष"],
+    ["Arthapatti", "अर्थापत्ति"],
+    ["Arthaapatti", "अर्थापत्ति"],
+    ["Anupalabdhi", "अनुपलब्धि"],
+    ["Saptaanna", "सप्तान्न"],
+    ["Prakriti", "प्रकृति"],
+    ["Pradhana", "प्रधान"],
+    ["Tanmatras", "तन्मात्रा"],
+    ["Prarabdha", "प्रारब्ध"],
+    ["Sanchita", "सञ्चित"],
+    ["Adhyaropa", "अध्यारोप"],
+    ["Naisargika", "नैसर्गिक"],
+    ["Nishedha", "निषेध"],
+    ["Kartritva", "कर्तृत्व"],
+    ["Bhoktritva", "भोक्तृत्व"],
+    ["Vimarsha", "विमर्श"],
+    ["Nischaya", "निश्चय"],
+    ["Sajaatiya", "सजातीय"],
+    ["Vijaatiya", "विजातीय"],
+    ["Adhikari", "अधिकारी"],
+    ["Adhikaris", "अधिकारी"],
+    ["Antaryami", "अन्तर्यामी"],
+    ["Vairagya", "वैराग्य"],
+    ["Vairaagya", "वैराग्य"],
+    ["Naiyayika", "नैयायिक"],
+    ["Naiyayikas", "नैयायिक"],
+    ["Charvaka", "चार्वाक"],
+    ["Charvakas", "चार्वाक"],
+    ["Chaarvaakas", "चार्वाक"],
+    ["Saankhya", "साङ्ख्य"],
+    ["Sankhya", "साङ्ख्य"],
+    ["Pramanas", "प्रमाण"],
+    ["Pramana", "प्रमाण"],
+    ["Samskaras", "संस्कार"],
+    ["Samskara", "संस्कार"],
+    ["Samashti", "समष्टि"],
+    ["Vyashti", "व्यष्टि"],
+    ["Sravana", "श्रवण"],
+    ["Manana", "मनन"],
+    ["Samadhi", "समाधि"],
+    ["Sadhana", "साधना"],
+    ["Sattwic", "सात्त्विक"],
+    ["Rajasic", "राजसिक"],
+    ["Tamasic", "तामसिक"],
+    ["Sattwa", "सत्त्व"],
+    ["Rajas", "रजस्"],
+    ["Tamas", "तमस्"],
+    ["Vasanas", "वासना"],
+    ["Vasana", "वासना"],
+    ["Upadhis", "उपाधि"],
+    ["Upadhi", "उपाधि"],
+    ["Avarana", "आवरण"],
+    ["Vikshepa", "विक्षेप"],
+    ["Adhyasa", "अध्यास"],
+    ["Apavada", "अपवाद"],
+    ["Neti Neti", "नेति नेति"],
+    ["Paroksha", "परोक्ष"],
+    ["Anumana", "अनुमान"],
+    ["Anubhuti", "अनुभूति"],
+    ["Brahman", "ब्रह्मन्"],
+    ["Ishwara", "ईश्वर"],
+    ["Purusha", "पुरुष"],
+    ["Avidya", "अविद्या"],
+    ["Ajnana", "अज्ञान"],
+    ["Mithya", "मिथ्या"],
+    ["Samsara", "संसार"],
+    ["Samsaara", "संसार"],
+    ["Mrinmaya", "मृण्मय"],
+    ["Dheemaya", "धीमय"],
+    ["Pralaya", "प्रलय"],
+    ["Swagata", "स्वगत"],
+    ["Svagata", "स्वगत"],
+    ["Vithanda", "वितण्डा"],
+    ["Swaroopa", "स्वरूप"],
+    ["Lakshana", "लक्षणा"],
+    ["Jaagrat", "जाग्रत्"],
+    ["Svapna", "स्वप्न"],
+    ["Turiya", "तुरीय"],
+    ["Taijasa", "तैजस"],
+    ["Prajna", "प्राज्ञ"],
+    ["Vishwa", "विश्व"],
+    ["Atman", "आत्मन्"],
+    ["Buddhi", "बुद्धि"],
+    ["Chitta", "चित्त"],
+    ["Pranas", "प्राण"],
+    ["Prana", "प्राण"],
+    ["Shruti", "श्रुति"],
+    ["Dharma", "धर्म"],
+    ["Karmas", "कर्म"],
+    ["Karma", "कर्म"],
+    ["Moksha", "मोक्ष"],
+    ["Sakshi", "साक्षी"],
+    ["Saakshi", "साक्षी"],
+    ["Teevra", "तीव्र"],
+    ["Kleshas", "क्लेश"],
+    ["Punya", "पुण्य"],
+    ["Paapa", "पाप"],
+    ["Bhaane", "भाने"],
+    ["Abhaane", "अभाने"],
+    ["Anvaya", "अन्वय"],
+    ["Vyatireka", "व्यतिरेक"],
+    ["Doshas", "दोष"],
+    ["Dosha", "दोष"],
+    ["Koshas", "कोश"],
+    ["Kosha", "कोश"],
+    ["Gunas", "गुण"],
+    ["Virat", "विराट्"],
+    ["Manas", "मनस्"],
+    ["Yukti", "युक्ति"],
+    ["Jivas", "जीव"],
+    ["Jeevas", "जीव"],
+    ["Jiva", "जीव"],
+    ["Jeeva", "जीव"],
+    ["Maya", "माया"],
+    ["Asat", "असत्"],
+    ["Chit", "चित्"],
+    ["Sat", "सत्"],
+    ["Vaada", "वाद"],
+    ["Jalpa", "जल्प"],
+    ["Katha", "कथा"],
+    ["Priya", "प्रिय"],
+    ["Pramoda", "प्रमोद"],
+    ["Moda", "मोद"],
+    ["Kama", "काम"],
+    ["Krodha", "क्रोध"],
+    ["Lobha", "लोभ"],
+    ["Moha", "मोह"],
+    ["Matsarya", "मात्सर्य"],
+    ["Mada", "मद"],
+    ["Manda", "मन्द"],
+    ["Nyaya", "न्याय"],
+    ["Viveka", "विवेक"],
+    ["Idam", "इदम्"],
+    ["Aham", "अहम्"],
+    ["Twam", "त्वम्"]
+  ].sort((a, b) => b[0].length - a[0].length);
+
+  const SANSKRIT_LOOKUP = Object.fromEntries(SANSKRIT_TERMS);
+  const SANSKRIT_REGEX = new RegExp(
+    "(?<![A-Za-z\\-])(" +
+      SANSKRIT_TERMS.map(([t]) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") +
+    ")(?![A-Za-z])",
+    "g"
+  );
+
+  function annotateDevanagariInDom(root) {
+    if (!root) return;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const p = node.parentElement;
+        if (!p) return NodeFilter.FILTER_REJECT;
+        if (p.closest("code, pre, script, style, textarea, input, select, option, svg, .translit, .sanskrit-dev, .dev-script, .dev-explicit")) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+
+    const textNodes = [];
+    let cur;
+    while ((cur = walker.nextNode())) textNodes.push(cur);
+
+    textNodes.forEach(node => {
+      const txt = node.nodeValue;
+      SANSKRIT_REGEX.lastIndex = 0;
+      let match;
+      let lastIdx = 0;
+      let changed = false;
+      const frag = document.createDocumentFragment();
+
+      while ((match = SANSKRIT_REGEX.exec(txt)) !== null) {
+        const term = match[1];
+        const dev = SANSKRIT_LOOKUP[term];
+        const endIdx = match.index + term.length;
+        const tail = txt.slice(endIdx);
+        // Skip if already followed by Devanagari in parentheses or text
+        if (/^\s*[\(\[]?\s*[\u0900-\u097F]/.test(tail)) continue;
+        // Avoid annotating 'Sat' inside 'Sat.' or similar edge cases; check valid lookup
+        if (!dev) continue;
+
+        changed = true;
+        if (match.index > lastIdx) {
+          frag.appendChild(document.createTextNode(txt.slice(lastIdx, match.index)));
+        }
+        frag.appendChild(document.createTextNode(term));
+        const span = document.createElement("span");
+        span.className = "dev-script";
+        span.textContent = ` (${dev})`;
+        frag.appendChild(span);
+        lastIdx = endIdx;
+      }
+
+      if (changed) {
+        if (lastIdx < txt.length) {
+          frag.appendChild(document.createTextNode(txt.slice(lastIdx)));
+        }
+        node.parentNode.replaceChild(frag, node);
+      }
+    });
+  }
+
   function applyTheme() {
     document.documentElement.setAttribute("data-theme", state.theme);
   }
@@ -1000,6 +1352,7 @@
     const filteredGlossary = cards.filter(g =>
       !gQuery ||
       g.term.toLowerCase().includes(gQuery) ||
+      (g.devanagari || "").includes(gQuery) ||
       g.short.toLowerCase().includes(gQuery) ||
       g.detail.toLowerCase().includes(gQuery)
     );
@@ -1015,7 +1368,7 @@
       <div class="section-header" style="margin-top:0;">
         <div>
           <h2>Sanskrit Flashcards, Glossary &amp; Adaptive Quiz</h2>
-          <p class="muted">Drill key terms across all 8 source documents and test conceptual, modern, and critical mastery.</p>
+          <p class="muted">Drill key terms in Roman and Devanagari across all 8 source documents and test conceptual, modern, and critical mastery.</p>
         </div>
       </div>
 
@@ -1025,10 +1378,11 @@
           <div class="flashcard" id="flashcardBox" role="button" tabindex="0" aria-label="Flip flashcard">
             <span class="badge primary" style="margin-bottom:0.6rem;">${escapeHtml(card.book)} • ${state.cardFlipped ? "Definition" : "Click to Reveal"}</span>
             ${!state.cardFlipped ? `
-              <h2 style="margin:0.3rem 0;">${escapeHtml(card.term)}</h2>
+              <h2 class="dev-explicit" style="margin:0.2rem 0;">${escapeHtml(card.term)}</h2>
+              <div class="sanskrit-dev" style="margin:0.1rem 0 0.45rem; font-size:1.18rem;">${escapeHtml(card.devanagari || "")}</div>
               <p class="muted" style="margin:0;">${escapeHtml(card.short)}</p>
             ` : `
-              <h4 style="margin:0.2rem 0; color:var(--primary);">${escapeHtml(card.term)}</h4>
+              <h4 class="dev-explicit" style="margin:0.2rem 0; color:var(--primary);">${escapeHtml(card.term)} <span class="dev-script">(${escapeHtml(card.devanagari || "")})</span></h4>
               <p style="margin:0.4rem 0 0; font-size:0.93rem;">${escapeHtml(card.detail)}</p>
             `}
           </div>
@@ -1048,12 +1402,12 @@
             <h3 style="margin:0;">Glossary Search</h3>
             <span class="tiny-muted">${filteredGlossary.length} terms</span>
           </div>
-          <input id="glossarySearchInput" class="input-field full-width" style="width:100%; margin-bottom:0.75rem;" type="search" placeholder="Search Sanskrit term or English concept..." value="${escapeHtml(state.glossarySearch)}" />
+          <input id="glossarySearchInput" class="input-field full-width" style="width:100%; margin-bottom:0.75rem;" type="search" placeholder="Search Sanskrit, Devanagari, or English concept..." value="${escapeHtml(state.glossarySearch)}" />
           <div style="max-height:245px; overflow-y:auto; display:flex; flex-direction:column; gap:0.55rem;">
             ${filteredGlossary.map(g => `
               <div style="padding:0.55rem 0.7rem; background:var(--bg-subtle); border-radius:8px;">
-                <div style="display:flex; justify-content:space-between;">
-                  <strong>${escapeHtml(g.term)}</strong>
+                <div style="display:flex; justify-content:space-between; gap:0.5rem;">
+                  <strong class="dev-explicit">${escapeHtml(g.term)} <span class="dev-script">(${escapeHtml(g.devanagari || "")})</span></strong>
                   <span class="tiny-muted">${escapeHtml(g.book)}</span>
                 </div>
                 <div style="font-size:0.82rem; color:var(--primary);">${escapeHtml(g.short)}</div>
@@ -1166,6 +1520,7 @@
     else if (state.activeView === "critiques") container.innerHTML = renderCritiques();
     else if (state.activeView === "practice") container.innerHTML = renderPractice();
 
+    annotateDevanagariInDom(container);
     bindDynamicEvents();
   }
 
@@ -1237,7 +1592,10 @@
         document.querySelectorAll("[data-ch-mod-tab]").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
         const box = document.getElementById("chModContent");
-        if (box) box.innerHTML = `<p style="margin:0;">${escapeHtml(ch.modernContext[btn.dataset.chModTab])}</p>`;
+        if (box) {
+          box.innerHTML = `<p style="margin:0;">${escapeHtml(ch.modernContext[btn.dataset.chModTab])}</p>`;
+          annotateDevanagariInDom(box);
+        }
       });
     });
 
