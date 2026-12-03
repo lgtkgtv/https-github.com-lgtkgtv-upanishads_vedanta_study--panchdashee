@@ -22,11 +22,11 @@ window.VEDANTA_DATA.chapters = [
       bottomLine: "Bottom Line: You are not the fluctuating body, mood, or social label—you are the invariant Awareness witnessing them, and clarity matures through reason, mental de-conditioning, and ethical action."
     },
     coreTakeaways: [
-      "Three-State Invariance: Objects change across Waking, Dream, and Deep Sleep, yet the witnessing awareness ('I') persists continuously (vv. 1.3–1.7).",
-      "Pratibandha (Obstruction): Like one child's voice drowned out by a Vedic chanting chorus, ego-noise masks underlying contentment by creating a counter-experience of lack (vv. 1.11–1.14).",
-      "Creation Framework (Adhyaropa–Apavada): Pure Awareness + Maya = Ishwara (macrocosm); + Avidya = Jiva (Prajna/Taijasa/Vishwa) via Tanmatras and 5-into-5 Pancheekarana (vv. 1.15–1.28).",
-      "Anvaya-Vyatireka ('Munja Grass Stripping'): Anything absent in any state (body in dream, thoughts in deep sleep, ignorance in Turiya) cannot be your essential Self (vv. 1.37–1.42).",
-      "Four Logical Fallacies (v. 1.50) & Sadhana: Exposes self-, mutual-, circular-, and infinite-regress defects in attribute-only metaphysics; outlines Sravana, Manana, Nididhyasana, Samadhi, and spontaneous Dharma."
+      "1. You Are the Same Watcher Across All 3 States (vv. 1.3–1.7): Every day you move through waking, dreaming, and deep sleep. Toys, rooms, and dreams keep changing, and in deep sleep even your thoughts vanish. Yet when you wake up you remember 'I slept and knew nothing'—proving the quiet Watcher inside you never turned off.",
+      "2. Why Inner Peace Feels Blocked (Pratibandha, vv. 1.11–1.14): Imagine a dad watching his son sing in a huge school choir. He sees his son's mouth moving, so he knows he's singing, yet he can't hear him because 100 other kids are singing louder. Similarly, peaceful joy is already inside you, but noisy cravings and worries ('I need more stuff!') drown it out and make you feel like something is missing.",
+      "3. How One Reality Appears as the Whole World (Adhyaropa–Apavada, vv. 1.15–1.28): Vedanta uses a temporary 'story of creation' as a training ladder, then removes the ladder once you understand. Think of Pure Awareness like electricity: running smoothly through nature's smart cosmic order (Maya), it acts like God (Ishwara) managing the universe; running through a confused individual mind (Avidya), it feels like a small person (Jiva). Everything physical is built by mixing 5 basic elements—space, air, fire, water, and earth (Tanmatras)—using a 50% + 4×12.5% recipe (Pancheekarana), creating our physical body, energy, feelings, thinking brain, and deep-sleep state.",
+      "4. The Elimination Test (Anvaya-Vyatireka, vv. 1.37–1.42): Like carefully peeling the tough outer layers off a stalk of grass to reach the tender core inside, look at what disappears in each state. Your body disappears in dreams; your thinking mind disappears in deep sleep; even blank sleep disappears in enlightenment (Turiya). Whatever can disappear cannot be the real 'you.'",
+      "5. Why Pure Logic Loops Forever & How to Practice (vv. 1.50–1.65): Verse 1.50 uses a funny 'football players passing the ball' puzzle to show that properties can't explain ultimate reality without going in circles or repeating forever (Four Doshas). To actually live this truth, practice 4 steps of Sadhana: listen carefully (Sravana), clear doubts with reason (Manana), unlearn small-ego habits (Nididhyasana), and rest calmly (Samadhi)—which naturally makes you kind and fair in daily life (Dharma)."
     ],
     sections: [
       {
@@ -126,11 +126,11 @@ window.VEDANTA_DATA.chapters = [
       bottomLine: "Bottom Line: Physical and mental things are temporary appearances borrowed from Existence (Sat). You keep navigating daily life sensibly, without mistaking fleeting forms for your ultimate reality."
     },
     coreTakeaways: [
-      "Everything Knowable Is 'This' (Idam): All 5 gross elements, 10 organs, mind, and ego are elemental/material (Bhautika) objects knowable via the 6 Pramanas (vv. 2.2–2.18).",
-      "Threefold Non-Duality (vv. 2.19–2.25): 'Ekam eva adviteeyam' rules out internal parts (Svagata), same-class peers (Sajaatiya), and rival existences (Vijaatiya).",
-      "Maya Is Neither Real Nor Unreal (vv. 2.47–2.59): Like a burning power inseparable from fire, Maya is Anirvachaneeya (inexplicable) and never adds a 'second' entity alongside Brahman.",
-      "Isolating Sat in Space & Elements (vv. 2.60–2.99): Space has 'room' + 'sound' + 'existence'; subtracting 'existence' collapses Space into nothing, proving Sat is the substratum (Adhaara).",
-      "Pragmatic Realism & Last Moment (vv. 2.99–2.109): Recognizing the world as Mithya does not mean walking into walls; 'last moment' (Antakaala) means the moment ignorance ends, not just physical death."
+      "1. Anything You Can Point To Is an 'Object,' Not 'You' (vv. 2.2–2.18): Your eyes, ears, hands, and even your thinking brain are built out of everyday elemental ingredients (from the food you eat—try skipping food and watch your memory slow down!). Because you can observe your body and thoughts like things on a screen, they belong to 'This' (Idam), not the Watcher.",
+      "2. Reality Has Zero Pieces or Rivals (vv. 2.19–2.25): Think of a mango tree. It has different parts inside (leaves, bark, fruit = Svagata), other trees like it nearby (apple tree = Sajaatiya), and completely different things around it (a rock = Vijaatiya). Ultimate Existence (Brahman) has none of those three divisions—it is completely one without a second.",
+      "3. What Maya Really Means (vv. 2.47–2.59): Don't picture Maya as a separate monster fighting God! Just as 'heat' isn't a second object sitting next to fire, Maya is simply the mysterious power by which one Reality looks like many changing shapes. Because the world appears and changes like a dream, it adds zero weight to true Reality ('1 + 0 = 1').",
+      "4. Spot Existence Hiding Inside Space & Objects (vv. 2.60–2.99): Look at an empty room. Space has 'roominess', carries sound, and 'exists.' Now try to subtract 'exists' in your imagination—the whole room vanishes! That shows Existence (Sat) is the real base holding up space, air, fire, water, and earth, not the other way around.",
+      "5. Stay Practical in Daily Life (vv. 2.99–2.109): Calling the world Mithya ('like a magic show') does NOT mean ignoring traffic or standing in front of a charging elephant—everyday safety rules still work! Instead, just like a ceiling fan whose blades coast smoothly after you flip the switch off (Prarabdha), dropping ignorance brings calm steadiness right now."
     ],
     sections: [
       {
@@ -229,11 +229,11 @@ window.VEDANTA_DATA.chapters = [
       bottomLine: "Bottom Line: Self-inquiry isn't like peeling an onion into nothingness—you cannot negate the very Witness that notices the peeling. You are the silent stage, not the temporary costumes."
     },
     coreTakeaways: [
-      "Note on Files: pd_ch3_qa.pdf is a byte-for-byte duplicate of pd_ch3.pdf (identical SHA-256 hash).",
-      "Controlling Power Increases Inwardly: Each subtler sheath (Annamaya -> Pranamaya -> Manomaya -> Vijnanamaya -> Anandamaya) interpenetrates and governs the outer ones (vv. 3.1–3.2).",
-      "Negating Every Kosha (vv. 3.3–3.10): Body is temporary; Prana is insentient; Mind fluctuates; Intellect sleeps; Anandamaya (Priya-Moda-Pramoda) is intermittent.",
-      "Peeling the Onion vs. The Experiencer (vv. 3.11–3.28): Unlike an onion whose layers leave nothing, negating the sheaths leaves the non-objectifiable Knower (Aparoksha, '7th Pramana').",
-      "Satyam-Jnaanam-Anantam & Cosmic Order (vv. 3.29–3.43): Brahman is non-negatable across time (Satyam), self-luminous (Jnaanam), unlimited in space/time/object (Anantam), and manifests via Maya as both Ishwara and Jiva."
+      "1. Quick File Note: pd_ch3_qa.pdf in the source library is an exact identical copy of pd_ch3.pdf (there is no extra Q&A file).",
+      "2. Five Nested Layers—Like Road Foundations (vv. 3.1–3.2): Think of yourself like five nested layers, each deeper layer steering the one outside it: (1) Physical body (Annamaya), (2) Breath & energy (Pranamaya), (3) Feelings & moods (Manomaya), (4) Thinking brain & ego (Vijnanamaya), and (5) Happy feelings & deep sleep (Anandamaya).",
+      "3. Why None of the 5 Layers Is the Real 'You' (vv. 3.3–3.10): Your physical body wasn't here before birth and won't last forever. Your breath-energy has no brain of its own (like gas in a car). Your moods flip every hour. Your thinking intellect turns off when you sleep. Even moments of getting a prize you wanted (Priya-Moda-Pramoda) fade quickly.",
+      "4. Why Peeling the Layers Doesn't Leave 'Nothing' (vv. 3.11–3.28): A critic asks: 'If you peel an onion layer by layer, nothing is left at the end!' The answer: when you peel away body, breath, moods, and thoughts, who is the One noticing that they are gone? You can't take a selfie of your own eyeballs without a mirror—and you don't need a microscope to know you are awake right now (Aparoksha).",
+      "5. Unbreakable, Self-Shining & Limitless (vv. 3.29–3.43): The Watcher never vanishes (Satyam), shines by itself without needing another flashlight (Jnaanam), and isn't boxed in by space or time (Anantam). Just like one guy can be called 'Dad' by his son and 'Grandpa' by his grandson, one Awareness is called Ishwara when running the universe and Jiva when wearing your 5 layers."
     ],
     sections: [
       {
@@ -333,11 +333,11 @@ window.VEDANTA_DATA.chapters = [
       bottomLine: "Bottom Line: The physical world isn't your prison—your mind's clingy 'Thought Pots' are. Change how you relate to thoughts and habits rather than trying to control the whole universe."
     },
     coreTakeaways: [
-      "Two Creators, One Diagnostic (v. 4.1): Distinguishing God's objective creation from the Jiva's subjective mental world shows you don't need to fix the cosmos to end suffering.",
-      "Visheshya vs. Visheshana (vv. 4.18–4.23): One gem causes joy, anger, or indifference depending on the mind's projection; one woman is simultaneously wife, daughter-in-law, sister-in-law, and mother via relational framing.",
-      "Clay Pot vs. Thought Pot (vv. 4.24–4.37): Vedanta accepts external objects (unlike Buddhist Vijnanavada), yet shows via 'What Happened to My Ganesh?' that joy/grief track the mental representation, not physical facts.",
-      "Yoga vs. Vedanta (vv. 4.38–4.42): Suppressing thoughts temporarily via breath-control ('holding the nose') fails once practice ends; insight into Mithya frees you while living in the world.",
-      "Twofold Jiva-Srishti & Baadhit Ahamkara (vv. 4.43–4.69): Keep scriptural inquiry until realization; eliminate strong passions (Teevra) and seemingly 'harmless' rumination (Manda, Gita 2.62–63) to avoid spiritual hypocrisy."
+      "1. Two Worlds—Nature's World vs. Your Mind's World (v. 4.1): There is the real outside world of trees, weather, and people (Ishwara-Srishti), and there is the second world your mind builds out of opinions, worries, and cravings (Jiva-Srishti). To be happy, you don't need to rebuild the whole planet—you just need to untangle the stories in your head.",
+      "2. Same Person or Gem, Totally Different Feelings (vv. 4.18–4.23): One shiny gem makes the winner jump with joy, makes the loser furious, and leaves a calm person completely unfazed. Similarly, one woman is a 'wife' to her husband, 'daughter-in-law' to his parents, and 'mom' to her kids. The physical object didn't change—only the mental labels changed!",
+      "3. Clay Pot vs. Thought Pot (vv. 4.24–4.37): Vedanta agrees real objects exist outside your head (like a real clay pot). Still, suffering comes from the 'thought pot' inside your mind! In the story 'What Happened to My Ganesh?', a dad breaks down crying over a fake rumor that his son died—yet smiles happily when his son actually passes away before the news reaches him. Your feelings follow what your mind believes.",
+      "4. Why Just Holding Your Breath Isn't Enough (vv. 4.38–4.42): Forcing your mind blank with breathing exercises works only 'while you hold your nose'—once you stop, old worries rush right back. Real freedom comes from clearly seeing that mental drama isn't real, so you stay calm right in the middle of everyday life.",
+      "5. Don't Use Philosophy as an Excuse & Watch Daydreams (vv. 4.43–4.69): Keep good study habits until wisdom clicks, then drop bad habits like anger and greed (Teevra) AND 'harmless' daydreaming (Manda)—because Gita 2.62 shows how daydreaming rolls downhill like a snowball into obsession and anger. Also, never use 'Nothing is real!' as a lame excuse to behave selfishly."
     ],
     sections: [
       {
@@ -436,11 +436,11 @@ window.VEDANTA_DATA.chapters = [
       bottomLine: "Bottom Line: All four Mahavakyas point to the same realization from four angles—defining Consciousness, noticing it firsthand, dropping ego-vs-cosmic divides, and verifying it in immediate awareness."
     },
     coreTakeaways: [
-      "Elementary vs. Advanced Pair: 33_Mahavakya_Viveka_-_Panchadashi.pdf (16 pp., 3 discussions, 2013) is the accessible intro; pd_ch5.pdf (50 pp., 12 lectures, 2018) adds 5 Identity Routes, Upadhi vs. Visheshana, Aitareya Ch. 3, Six Pramanas, and Mandukya Om mapping.",
-      "1. Prajnanam Brahma (Rig / Aitareya, vv. 1–2): Lakshana Vakya — Pure Consciousness (Sakshi, not ego-Jiva) is the single invariant behind sight, hearing, smell, speech, and taste across all beings.",
-      "2. Aham Brahmasmi (Yajur / Brihadaranyaka, vv. 3–4): Anubhava Vakya — First-person witness-identity; warns against 'Jnatritva Bhava' (spiritual ego-inflation after intellectual study).",
-      "3. Tat Twam Asi (Sama / Chandogya, vv. 5–6): Upadesha Vakya — Equates 'That' (limitless Sat free of Svagata/Sajaatiya/Vijaatiya differences) with 'Thou' (beyond body/senses), yielding '1 + 0 = 1'.",
-      "4. Ayam Atma Brahman (Atharva / Mandukya, vv. 7–8): Anusandhana Vakya — 'This' inner Self is self-shining (Swaprakasha) and directly known (Aparoksha) without intermediary Pramanas."
+      "1. Two Versions in Your Collection: Text 33 (16 pages, 2013) is the short, beginner-friendly version of these 8 verses; pd_ch5.pdf (50 pages, 2018) is the deep-dive version with extra logic puzzles and Upanishad stories.",
+      "2. Saying #1 — 'Consciousness Is Infinite' (Prajnanam Brahma, vv. 5.1–5.2): What lets you see a sunset, hear music, or taste mango? Not eyeballs or taste buds by themselves—it's the awake Awareness inside. Just like empty space inside a jar isn't stained by the jar (Upadhi), that same Awareness shines inside every creature.",
+      "3. Saying #2 — 'I Am That Infinite Reality' (Aham Brahmasmi, vv. 5.3–5.4): This doesn't mean bragging 'My ego is God!'—Book 5 warns that bragging about how smart you are (Jnatritva Bhava) is like throwing away wheat grain and selling the empty husks! It means noticing the calm Witness behind your thoughts.",
+      "4. Saying #3 — 'You Are That' (Tat Twam Asi, vv. 5.5–5.6): At first, comparing a small person ('Thou') to the giant universe-maker ('That') sounds like saying an ant equals an elephant. When you strip away both the small body-costume and the giant cosmic-costume, the exact same Pure Awareness remains on both sides (`1 + 0 = 1`).",
+      "5. Saying #4 — 'This Inner Self Is the Truth' (Ayam Atma Brahman, vv. 5.7–5.8): You don't need a telescope or a textbook to prove you are conscious right now. Your inner Awareness shines by itself (Swaprakasha) and is known directly without any middleman (Aparoksha)."
     ],
     sections: [
       {
@@ -539,11 +539,11 @@ window.VEDANTA_DATA.chapters = [
       bottomLine: "Bottom Line: Individuality is a shimmering reflection on a painted canvas, not your fundamental substance—and systematically comparing rival Indian schools reveals why Advaita insists on one partless Witness."
     },
     coreTakeaways: [
-      "The 6-Stage Painted Canvas (vv. 6.1–6.9): White cloth (Chit) -> Starch (Antaryami) -> Sketch (Hiranyagarbha) -> Colour (Virat) -> Painted Clothes (Jeeva/Chidaabhaasa) -> Changing hues (Samsara).",
-      "Fourfold Consciousness Grid (vv. 6.17–6.24): Maha-akasha (Brahman) vs. Megha-akasha (Ishwara) vs. Ghata-akasha (Kootastha) vs. Jala-akasha (Jeeva).",
-      "Avarana & Vikshepa (vv. 6.25–6.52): Non-apprehension triggers mis-apprehension (shell mistaken for silver); 'self' (Svayam) pervades even inert objects, while sentience arises from the subtle body's reflection.",
-      "Why the Body Outlives Ignorance (vv. 6.53–6.57): Realization immediately destroys errors (Kevala Vikshepa), while Prarabdha-driven momentum keeps the body running until natural death.",
-      "Grand Survey of Indian Philosophy (vv. 6.58–6.101): Audits 7 candidates for Self (Body, Senses, Prana, Mind, Momentary Intellect, Void, Deep-sleep Ignorance), 3 sizes (Atom, Body-sized Jain, Infinite), and 3 sentience theories (Nyaya, Bhatta, Saankhya)."
+      "1. The 6-Stage Painting Story (vv. 6.1–6.9): Imagine painting a mural on a clean white cloth. First comes the white cloth (Pure Awareness), then starch to stiffen it (God's plan/Ishwara), pencil outlines (the invisible mind-blueprint/Hiranyagarbha), bright paints (the physical world/Virat), clothes painted on people—not rocks!—(individual souls/Jeeva), and shifting colors on those clothes (happy/sad life events/Samsara). Yet the white cloth itself never gets wet or stained!",
+      "2. Four Names for One Sky of Awareness (vv. 6.17–6.24): Think of sky in four places: the huge open sky (Brahman), sky reflected in tiny cloud droplets (Ishwara), sky inside an empty pot (Kootastha, your steady inner witness), and sky shimmering in wavy water inside the pot (Jeeva, your restless ego).",
+      "3. Hide-and-Seek Illusion (Avarana & Vikshepa, vv. 6.25–6.52): In dim light, first you can't see a seashell clearly (Avarana—veiling), and then your brain guesses 'Whoa, a shiny silver coin!' (Vikshepa—projecting). That's how we forget our peaceful core and invent ego drama.",
+      "4. Why a Wise Person Keeps Living After Waking Up (vv. 6.53–6.57): Once you realize a rope isn't a snake, the fear vanishes instantly (Kevala Vikshepa). Still, the sage's body keeps going for years—just like an arrow that's already been shot keeps flying until it runs out of momentum (Prarabdha).",
+      "5. Testing 7 Rival Answers to 'Who Am I?' (vv. 6.58–6.101): Vidyaranya acts like a detective checking 7 suspects for 'the real Self'—the Body, Senses, Breath, Moods, split-second Thoughts (like fast movie frames), pure Nothingness, and Sleep—plus whether the soul is tiny as an atom or body-shaped like a coat, showing why only one partless, infinite Witness passes every test."
     ],
     sections: [
       {
@@ -642,11 +642,11 @@ window.VEDANTA_DATA.chapters = [
       bottomLine: "Bottom Line: Diverse views of God point to one organizing principle behind natural law and personal psychology—and recognizing your own latent habit-'software' is the key to genuine self-direction."
     },
     coreTakeaways: [
-      "Editorial Completeness Note: Commentary in pd_ch6.2.pdf ends at Verse 174 (p. 79) due to Swami Advayananda's illness in late 2019; Verses 175–185 contain only Devanagari, transliteration, and unfinished template stubs.",
-      "Six Concepts of Ishwara (vv. 6.102–6.124): Moves from Patanjali's detached Purusha and Nyaya's active Ruler, to Hiranyagarbha, Virat, personal deities (Brahma/Vishnu/Shiva/Ganesha/folk deities), and finally Advaita's unified Abhinna Nimitta-Upadana Ishwara.",
-      "Three Standpoints on Maya (vv. 6.125–6.130): To the Layman, Maya is real (Sat); to the Seeker/Scientist, inexplicable (Mithya/Anirvachaneeya); to the Sage (Jnani), negligible (Tuccha/Asat).",
-      "Kim, Katham & Kimartham (vv. 6.134–6.150): Science brilliantly investigates 'How' (Katham) nature operates—like Marconi's radio or embryonic growth—yet hits a mystery wall on 'Why' Consciousness arises (Kimartham).",
-      "Vasanas as DNA/Software & Antaryami (vv. 6.151–6.174): Latent tendencies stored in Maya/sleep sprout into minds and bodies like code printing output; Ishwara pervades the universe as threads pervade cloth and governs through each being's own Vasanas."
+      "1. Incomplete Book Note: In pd_ch6.2.pdf, full explanations stop at Verse 174 (p. 79) because the teacher fell ill in late 2019; Verses 175–185 only have raw Sanskrit lines without notes.",
+      "2. Six Ways People Picture God (Ishwara, vv. 6.102–6.124): Like neat rows of classroom chairs that didn't arrange themselves, nature obeys strict laws. Some people picture God as an unattached cosmic referee (Yoga), an active planner (Nyaya), the cosmic mind (Hiranyagarbha), the whole universe's body (Virat), or beloved temple deities (Brahma, Vishnu, Shiva, Ganesha). Advaita connects them all as different lenses on one Awareness.",
+      "3. Three Ways to Look at the Magic Show (Maya, vv. 6.125–6.130): To everyday eyes, the world looks 100% solid (Vaastavee). To a deep thinker, it's a puzzling riddle (Anirvachaneeya—like a magician sawing a box in half). To a wise sage, it's harmless background fluff (Tucchaa)—like a jeweller who looks at a gold ring and only sees pure gold weight.",
+      "4. Where 'How' Meets 'Why' (vv. 6.134–6.150): Science is awesome at explaining HOW things work—like how radio waves travel or how a tiny banyan seed grows into a giant tree. Yet if you keep asking WHY Awareness exists at all, even the smartest thinker hits a wall of wonder.",
+      "5. Hidden Habits Like Computer Code & Puppet Strings (vv. 6.151–6.174): In deep sleep, your personality habits (Vasanas) don't vanish—they pack down like DNA or computer code waiting to print out again when you wake up! As the inner controller (Antaryami), God doesn't randomly boss you around—you move along the strings of your own past habits, like threads woven all through a cloth."
     ],
     sections: [
       {
