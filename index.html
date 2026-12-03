@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panchadashi Study Studio — Interactive Vedantic Philosophy, Modern Context & Critique</title>
+  <meta name="description" content="Interactive, personalized study platform for Swami Vidyaranya's Panchadashi (Books 1–6.2 & Mahavakya Viveka), exploring core philosophy, modern scientific/psychological/ethical relevance, and critical perspectives." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+      <button id="menuToggle" class="icon-btn" aria-label="Toggle Navigation" aria-expanded="false">☰</button>
+      <div class="brand-compact">
+        <span class="brand-om" aria-hidden="true">ॐ</span>
+        <span>Panchadashi Studio</span>
+      </div>
+      <button id="themeToggleMobile" class="icon-btn" aria-label="Toggle Theme">◐</button>
+    </header>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">ॐ</div>
+          <div>
+            <h1>Panchadashi</h1>
+            <p class="brand-sub">Interactive Study Studio</p>
+          </div>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="Toggle Dark/Light Theme" aria-label="Toggle Theme">◐</button>
+      </div>
+
+      <!-- Personalized Profile Pill -->
+      <div class="profile-widget" id="profileWidget">
+        <div class="profile-widget-top">
+          <span class="profile-label">Active Study Lens</span>
+          <button id="openPersonalizeBtn" class="text-link-btn">Customize</button>
+        </div>
+        <div id="activeLensBadge" class="active-lens-pill">Science &amp; Philosophy of Mind</div>
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span>Course Progress</span>
+            <strong id="sidebarProgressText">0 / 7</strong>
+          </div>
+          <div class="progress-bar"><div id="sidebarProgressFill" class="progress-fill" style="width: 0%"></div></div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="mainNav">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">◈</span>
+          <span>Overview &amp; Path</span>
+        </button>
+        <button class="nav-item" data-view="chapters">
+          <span class="nav-icon">📖</span>
+          <span>Chapter Tutorials</span>
+          <span class="nav-pill">7</span>
+        </button>
+        <button class="nav-item" data-view="labs">
+          <span class="nav-icon">🧪</span>
+          <span>Interactive Labs</span>
+          <span class="nav-pill">5</span>
+        </button>
+        <button class="nav-item" data-view="modern">
+          <span class="nav-icon">🌐</span>
+          <span>Modern Relevance</span>
+        </button>
+        <button class="nav-item" data-view="critiques">
+          <span class="nav-icon">⚖</span>
+          <span>Critiques &amp; Blind Spots</span>
+        </button>
+        <button class="nav-item" data-view="practice">
+          <span class="nav-icon">✦</span>
+          <span>Glossary, Cards &amp; Quiz</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="exportNotesBtn" class="secondary-btn small full-width">Export Progress &amp; Notes</button>
+        <p class="tiny-muted">100% static • Saves locally in browser • GitHub Pages ready</p>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main id="mainContent" class="main-content" tabindex="-1">
+      <div id="viewContainer" class="view-container"></div>
+    </main>
+  </div>
+
+  <!-- Personalization Modal -->
+  <div id="personalizeModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="personalizeTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="personalizeTitle">Personalize Your Study Experience</h2>
+          <p class="muted">Tailor chapter highlights, reading pace, and focus areas. Saved automatically in your browser.</p>
+        </div>
+        <button id="closePersonalizeBtn" class="icon-btn" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label class="group-label">1. Choose Your Primary Lens</label>
+          <div id="lensChoices" class="choice-grid"></div>
+        </div>
+        <div class="form-group">
+          <label class="group-label">2. Study Depth &amp; Pace</label>
+          <div id="paceChoices" class="pace-grid">
+            <button class="choice-chip" data-pace="quick">
+              <strong>Quick Overview</strong>
+              <span>TL;DR + Key Takeaways + Analogies (~7–10 min/book)</span>
+            </button>
+            <button class="choice-chip" data-pace="deep">
+              <strong>Deep Scholarly</strong>
+              <span>Full verse walkthroughs, Sanskrit, Modern Context &amp; Critiques</span>
+            </button>
+          </div>
+        </div>
+        <div class="form-group inline-actions">
+          <button id="importBtn" class="secondary-btn small">Import Backup JSON</button>
+          <input id="importFileInput" type="file" accept="application/json" class="hidden" />
+          <button id="resetProgressBtn" class="danger-btn small">Reset All Progress</button>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="savePersonalizeBtn" class="primary-btn">Apply Preferences</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Data Modules (Classic script tags so site works via both file:// and GitHub Pages HTTPS) -->
+  <script src="data/corpus-meta.js"></script>
+  <script src="data/chapters.js"></script>
+  <script src="data/critiques.js"></script>
+  <script src="data/glossary-quizzes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

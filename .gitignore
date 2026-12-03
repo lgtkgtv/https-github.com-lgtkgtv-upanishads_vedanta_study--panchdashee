@@ -1,0 +1,6 @@
+# Exclude source PDFs (copyrighted material; not required by the static website)
+pdf/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
