@@ -247,6 +247,15 @@
     ["Antaryami", "अन्तर्यामी"],
     ["Vairagya", "वैराग्य"],
     ["Vairaagya", "वैराग्य"],
+    ["Meemamsakas", "मीमांसक"],
+    ["Pranayama", "प्राणायाम"],
+    ["Vaastavee", "वास्तवी"],
+    ["Tucchaa", "तुच्छा"],
+    ["Katham", "कथम्"],
+    ["Kimartham", "किमर्थम्"],
+    ["Bhedas", "भेद"],
+    ["Bheda", "भेद"],
+    ["Devadatta", "देवदत्त"],
     ["Naiyayika", "नैयायिक"],
     ["Naiyayikas", "नैयायिक"],
     ["Charvaka", "चार्वाक"],
@@ -542,7 +551,7 @@
       <div class="section-header">
         <div>
           <h3>All 7 Interactive Study Modules</h3>
-          <p class="tiny-muted">Click any module to read its 60-second TL;DR, interactive verses, analogies, modern context, and critical pauses.</p>
+          <p class="tiny-muted">Click any module to read its self-contained 60-second summary, interactive verses, analogies, modern context, and critical pauses.</p>
         </div>
       </div>
 
@@ -654,8 +663,22 @@
         </div>
 
         <div class="tldr-box" style="margin-top:1rem;">
-          <strong>60-Second Summary (TL;DR):</strong>
-          <p style="margin:0.35rem 0 0;">${escapeHtml(ch.tldr)}</p>
+          <div class="tldr-header">
+            <strong>60-Second Executive Summary</strong>
+            <span class="badge primary">Self-Contained Plain-English Guide</span>
+          </div>
+          ${ch.quickSummary ? `
+            <p class="tldr-question"><strong>Core Question:</strong> <em>${escapeHtml(ch.quickSummary.question)}</em></p>
+            <div class="tldr-points">
+              ${ch.quickSummary.points.map(pt => `
+                <div class="tldr-point">
+                  <div class="tldr-point-title">${escapeHtml(pt.label)}</div>
+                  <p style="margin:0.2rem 0 0; font-size:0.93rem;">${escapeHtml(pt.text)}</p>
+                </div>
+              `).join("")}
+            </div>
+            <p class="tldr-bottom">${escapeHtml(ch.quickSummary.bottomLine)}</p>
+          ` : `<p style="margin:0.35rem 0 0;">${escapeHtml(ch.tldr)}</p>`}
         </div>
 
         <div class="lens-banner">

@@ -534,8 +534,50 @@ tr:last-child td {
   border: 1px solid var(--border);
   border-left: 4px solid var(--primary);
   border-radius: var(--radius-sm);
-  padding: 1rem 1.15rem;
+  padding: 1.15rem 1.25rem;
   margin-bottom: 1.2rem;
+}
+
+.tldr-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.tldr-question {
+  margin: 0 0 0.75rem;
+  font-size: 0.98rem;
+}
+
+.tldr-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.tldr-point {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.75rem 0.9rem;
+}
+
+.tldr-point-title {
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: var(--primary);
+}
+
+.tldr-bottom {
+  margin: 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 0.92rem;
 }
 
 .accordion-item {
@@ -982,7 +1024,7 @@ textarea.notes-area {
   .main-content {
     padding: 1.2rem 1rem 3rem;
   }
-  .stat-grid, .grid-2, .grid-3, .kosha-layout, .choice-grid, .pace-grid {
+  .stat-grid, .grid-2, .grid-3, .kosha-layout, .choice-grid, .pace-grid, .tldr-points {
     grid-template-columns: 1fr;
   }
 }
